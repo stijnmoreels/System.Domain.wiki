@@ -4,8 +4,9 @@
 
 Welcome on the wiki page!
 
-To get an overal view on the package, see the [Read World Example](real-world-example.md).
+To see the library in action, see the [Read World Example](/stijnmoreels/System.Domain/wiki/real-world-example) where we serialize and XML file to a trusted **Domain Model**.
 
-* [Trusted Models](trusted-models.md) expands more on the different types that can be used in your domain
-* [Untrusted Models](untrusted-models.md) expands more on how you should indicate whether a type is trusted or not
-* [Read Once Object](read-once-object.md) explains the `ReadOnce` functionality
+* [Trusted Models](/stijnmoreels/System.Domain/wiki/trusted-models) expands more on the different types that can be used in your domain
+* [Untrusted Models](stijnmoreels/System.Domain/wiki/untrusted-models) expands more on how you should indicate whether a type is trusted or not
+* [Specification](/stijnmoreels/System.Domain/wiki/spec) introduces you to the fluent API for writing **Domain Invariants** (validation)
+* [Read Once Object](stijnmoreels/System.Domain/wiki/read-once-object) explains the `ReadOnce` functionality
